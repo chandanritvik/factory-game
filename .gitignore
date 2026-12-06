@@ -1,0 +1,7 @@
+.godot/
+build/
+.DS_Store
+
+# Third-party asset pack: kept locally, not redistributed
+assets_raw/
+Reference_image.png
